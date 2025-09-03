@@ -20,7 +20,7 @@ This implementation contains endpoints to create direct debit with a ***REST API
 ---
 
 
-To create a direct debit, make an **HTTP POST** request to the endpoint <https://directdebit.spaybusiness.com/api/v1/direct-debit> e.g The sample code shows how this can be done using NodeJs
+To create a direct debit, make an **HTTP POST** request to the endpoint <https://dd.spaybusiness.com/api/v1/direct-debit> e.g The sample code shows how this can be done using NodeJs
 
 ```javascript
 const http = require('http');
