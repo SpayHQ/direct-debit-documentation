@@ -186,7 +186,7 @@ req.end();
 
 ----
 
-To get the status of direct debit previously created, make an **HTTP GET** request to the endpoint <https://directdebit.spaybusiness.com/api/v1/direct-debit/status>
+To get the status of direct debit previously created, make an **HTTP GET** request to the endpoint <https://dd.spaybusiness.com/api/v1/direct-debit/status>
 e.g The sample code shows how this can be done using NodeJs
 
 ```javascript
@@ -293,7 +293,7 @@ req.end();
 
 When a direct debit is created, a unique field (slug) is attached to every mandate created and this can be used to query the direct debit.
 
-To get a direct debit by slug, make an **HTTP GET** request to the endpoint <https://directdebit.spaybusiness.com/api/v1/direct-debit/${slug}> replacing {$slug} with the slug of the direct debit being queried
+To get a direct debit by slug, make an **HTTP GET** request to the endpoint <https://dd.spaybusiness.com/api/v1/direct-debit/${slug}> replacing {$slug} with the slug of the direct debit being queried
 e.g The sample code shows how this can be done using NodeJs
 
 
@@ -416,7 +416,7 @@ req.end();
 
 You can fetch all direct debit (emandate) created so far on our system.
 
-To get all direct debit, make an **HTTP GET** request to the endpoint <https://directdebit.spaybusiness.com/api/v1/direct-debit?tag=TMH_tfzmeu4fnfd8hw4&merchant-code=TMH_tfzmeu4fnfd8hw4&limit=10&offset=0>
+To get all direct debit, make an **HTTP GET** request to the endpoint <https://dd.spaybusiness.com/api/v1/direct-debit?tag=TMH_tfzmeu4fnfd8hw4&merchant-code=TMH_tfzmeu4fnfd8hw4&limit=10&offset=0>
 e.g The sample code shows how this can be done using NodeJs
 
 
